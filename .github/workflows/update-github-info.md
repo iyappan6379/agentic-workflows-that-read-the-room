@@ -18,9 +18,9 @@ network:
     - github.com
     - github.blog
     - awesome-copilot.github.com
-model-routing: false
 engine:
   id: copilot
+  model: gpt-5.6-luna-free-auto
   copilot-sdk: true
 ---
 
