@@ -24,12 +24,13 @@ engine:
 
 # Update Mona's GitHub Info website
 
-Read Mona's notes in `notes/mona-notes.md` before making changes. Use Mona's notes, the GitHub Blog, and the GitHub Changelog as your sources.
+Read `notes/mona-notes.md` before making changes.
 
 Use these sources:
 
+- `notes/mona-notes.md`
 - GitHub Blog: https://github.blog/latest/
-- GitHub Changelog: https://github.blog/latest/changelog/
+- GitHub Changelog: https://github.blog/changelog/
 
 Update `site/content/github-info.md` with fresh, accurate information from those sources.
 
